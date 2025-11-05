@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://2q3bfloeaijy"]
+
+[ext_resource type="Texture2D" uid="uid://cigv0a6ukm0o4" path="res://558996478_122185432460565117_7166914916670443293_n.jpg" id="1_2fnax"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="plearm_exe" type="Sprite2D" parent="."]
+position = Vector2(380, 338)
+texture = ExtResource("1_2fnax")
